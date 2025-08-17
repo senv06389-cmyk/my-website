@@ -1,0 +1,132 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyPortfolio</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <div class="home-content">
+      <h1>Welcome to My Portfolio</h1>
+      <p>I'm a passionate developer, building modern and creative web solutions.</p>
+      <button class="cta-btn">Explore More</button>
+    </div>
+  </section>
+  <!-- About Section -->
+<section id="about" class="about reveal">
+  <div class="about-container">
+    
+    <!-- Profile Picture -->
+    <div class="about-img-top">
+      <img src="website-pic.jpg" alt="Profile Picture">
+    </div>
+
+    <!-- Text -->
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+        Hello! I'm a passionate web developer who loves creating responsive, 
+        user-friendly, and visually appealing websites. I enjoy learning new 
+        technologies and solving real-world problems with code.
+      </p>
+      <ul class="skills">
+        <li>✔ HTML, CSS & JavaScript</li>
+        <li>✔ Responsive Web Design</li>
+        <li>✔ UI/UX Fundamentals</li>
+      </ul>
+      <button class="cta-btn" onclick="document.querySelector('#projects').scrollIntoView({behavior: 'smooth'})">
+        View My Projects
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+  <div class="section-header">
+    <h2>My Projects</h2>
+    <p>Here are some fictional projects that highlight my skills and creativity.</p>
+  </div>
+
+  <div class="project-grid">
+    <!-- Project Card 1 -->
+    <div class="project-card">
+      <img src="https://picsum.photos/600/400?random=1" alt="Project 1">
+      <h3>Portfolio Website</h3>
+      <p>A personal portfolio website to showcase skills, projects, and contact details.</p>
+      <a href="#" class="btn">View Project</a>
+    </div>
+
+    <!-- Project Card 2 -->
+    <div class="project-card">
+      <img src="https://picsum.photos/600/400?random=2" alt="Project 2">
+      <h3>E-commerce Store</h3>
+      <p>A fictional online store with shopping cart, product pages, and payment integration.</p>
+      <a href="#" class="btn">View Project</a>
+    </div>
+
+    <!-- Project Card 3 -->
+    <div class="project-card">
+      <img src="https://picsum.photos/600/400?random=3" alt="Project 3">
+      <h3>Blog Platform</h3>
+      <p>A blogging website where users can write, share, and interact with posts.</p>
+      <a href="#" class="btn">View Project</a>
+    </div>
+  </div>
+</section>
+
+  </div><!-- Contact Us Section -->
+<section id="contact" class="contact">
+  <div class="section-header">
+    <h2>Contact Me</h2>
+    <p>Have a question or want to work together? Fill out the form below.</p>
+  </div>
+
+  <div class="contact-form">
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="formMessage" class="form-message"></p>
+  </div>
+
+  <!-- Direct Contact Info -->
+  <div class="contact-info">
+    <h3>Or reach me directly:</h3>
+    <ul>
+      <li><a href="mailto:example@email.com" target="_blank">📧 example@email.com</a></li>
+      <li><a href="https://wa.me/1234567890" target="_blank">💬 WhatsApp: +91 1234567890</a></li>
+      <li><a href="https://www.linkedin.com/in/your-profile" target="_blank">🔗 LinkedIn Profile</a></li>
+    </ul>
+  </div>
+
+</section>
+
+
+
+
+
+  <script src="script.js"></script>
+  <!-- Scroll to Top Button -->
+<button id="scrollTopBtn">↑</button>
+
+</body>
+</html>
